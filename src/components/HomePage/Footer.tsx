@@ -31,7 +31,9 @@ const socialLinks = [
 
 export default function Footer() {
   return (
-    <footer className="
+    <footer 
+    id="footer"
+    className="
          bg-linear-to-b from-gray-100/40 via-gray-700/100 to-gray-400/100
         backdrop-blur-xl
         border-t

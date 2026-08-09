@@ -1,6 +1,7 @@
 import PortfolioCarousel from "./PortFolioCarousel";
 import TeamWorksCarousel from "./TeamWorksCarousel";
 import Bunny from "./Bunny";
+import Footer from "./Footer";
 
 export default function PortfolioSection() {
   return (
@@ -119,6 +120,27 @@ export default function PortfolioSection() {
               I have more art works, but I save those in my social media, that
               you could find at the end of this page.
             </p>
+            <button
+            onClick={() =>
+                document
+                  .getElementById("footer")
+                  ?.scrollIntoView({ behavior: "smooth" })
+              }
+              className="
+              bg-linear-to-b from-white via-cyan-600 to-cyan-300
+              bg rounded-2xl
+              text-white
+               hover:from-cyan-50/100 hover:via-gray-700/100 hover:to-gray-400/100
+              w-40
+              h-15
+              py-0.4
+              font-extrabold
+                transition-all duration-300 ease-out
+                     hover:-translate-y-1
+              "
+            >
+             Footer 
+            </button>
           </div>
         </div>
       </section>
