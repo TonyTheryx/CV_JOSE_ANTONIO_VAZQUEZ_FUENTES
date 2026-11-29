@@ -11,7 +11,8 @@ body { margin: 0; font-family: "Segoe UI", sans-serif; }
   background-attachment: fixed;
 }
 
-.home-content { width: min(100%, 1120px); margin: 0 auto; }
+.home-content { width: min(100%, 1120px); margin: 0 auto;}
+
 .home-hero, .home-content #portfolio, .home-content #disciplines, .home-content #technologies {
   border: 1px solid rgba(255,255,255,.92);
   background: linear-gradient(145deg, rgba(255,255,255,.82), rgba(222,246,255,.82));
@@ -50,7 +51,7 @@ body { margin: 0; font-family: "Segoe UI", sans-serif; }
 .home-intro-copy p:not(.home-kicker) { margin: .35rem 0; color: #70818d; font-size: clamp(.98rem, 1.5vw, 1.1rem); line-height: 1.7; }
 .home-intro-copy p + p:not(.home-kicker) { padding-top: .75rem; border-top: 1px solid #d9e9f1; }
 .home-quick-links { display: flex; gap: .65rem; margin-top: .8rem; }
-.home-quick-links a, .home-quick-links button { display: grid; width: 54px; height: 54px; place-items: center; border: 1px solid white; border-radius: 50%; color: #2788bc; font-size: 1.45rem; background: linear-gradient(145deg, #fff, #a9e3f5); box-shadow: 0 3px 8px #5a91aa44; cursor: pointer; transition: transform .2s; }
+.home-quick-links a, .home-quick-links button { display: grid; width: 54px; height: 54px; place-items: center; border: 1px solid white; border-radius: 50%; color: #2788bc; font-size: 1.45rem; background: linear-gradient( #ffffff,#41abcb, #5ad4fa); box-shadow: 0 3px 8px #5a91aa44; cursor: pointer; transition: transform .2s; }
 .home-quick-links a:hover, .home-quick-links button:hover { transform: translateY(-3px) scale(1.04); }
 .home-scroll-hint { display: flex; align-items: center; gap: .6rem; margin: 1rem auto 0; border: 0; color: #5e94b1; font: inherit; background: none; cursor: pointer; }
 .home-content #portfolio, .home-content #disciplines, .home-content #technologies { margin-top: 2rem; border-radius: 28px; color: #587489; }

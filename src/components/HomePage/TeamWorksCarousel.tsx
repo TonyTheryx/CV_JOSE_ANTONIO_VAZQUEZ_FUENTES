@@ -33,7 +33,7 @@ const teamWorksItems = [
   }
 ];
 
-export default function TeamWorksCarousel() {
+export default function     TeamWorksCarousel() {
   const [current, setCurrent] = useState(0);
 
   const next = () =>

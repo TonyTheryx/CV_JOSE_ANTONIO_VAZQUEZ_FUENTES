@@ -6,7 +6,7 @@ const jumpTo = (id: string) =>
 
 export default function HeroSection() {
   return (
-    <section className="home-hero" aria-labelledby="home-title">
+    <section className="home-hero grid-cols-2" aria-labelledby="home-title">
       <div className="home-hero-banner">
         <div className="home-title-strip">
           <p className="home-eyebrow">Artist · Developer · Maker</p>
