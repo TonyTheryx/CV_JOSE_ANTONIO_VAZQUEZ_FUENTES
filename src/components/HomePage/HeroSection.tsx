@@ -7,7 +7,7 @@ const sections = [
   { id: "portfolio", label: "Portfolio" },
   { id: "disciplines", label: "Disciplinas" },
   { id: "technologies", label: "Tech" },
-  { id: "footer", label: "Contacto" },
+  { id: "footer", label: "Contact" },
 ] as const;
 
 const jumpTo = (id: string) => {
@@ -57,7 +57,7 @@ export default function HeroSection() {
   }, []);
 
   return (
-    <section className="home-hero" aria-labelledby="home-title">
+    <section className="grid-cols-2">
       <nav className="home-folder-tabs" aria-label="Homepage sections">
         {sections.map(({ id, label }) => (
           <button
@@ -74,8 +74,8 @@ export default function HeroSection() {
           </button>
         ))}
       </nav>
-
-      <div className="home-folder-body">
+        
+      <div className="home-folder-body right-20">
         <HeroBackdrop />
 
         <div className="home-folder-content">
@@ -96,12 +96,15 @@ export default function HeroSection() {
             <span className="home-ribbon-star" aria-hidden="true">✧</span>
           </div>
 
+        {/* */}
           <div className="home-intro-card">
             <aside className="home-profile-column">
               <div className="home-avatar-frame">
                 <img src={BunnyImage} alt="A blue bunny character illustration" />
               </div>
-              <div className="home-name-badge"><FaPalette aria-hidden="true" /> Multi-disciplinary creator</div>
+              <div className="rounded-full bg-linear-to-b from-blue-50 via-blue-500 to-blue-50 text-blue-50 font-black p-2 flex items-center gap-2">
+               Multi-disciplinary creator
+              </div>
               <ul className="home-interest-list">
                 <li>Digital art & illustration</li>
                 <li>3D and game development</li>

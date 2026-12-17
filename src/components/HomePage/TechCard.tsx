@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import Water from "./Images/Water.jpg";
+import Water from "./Images/efraimstochter-lemon-surgeonfish-793384_1920.jpg";
 
 type TechCardProps = {
     icon: ReactNode;
@@ -62,7 +62,7 @@ export default function TechCard({
             flex-col
             
             ">
-                <div className=" bg-cyan-600/50 rounded-[28px]" >
+                <div className=" bg-cyan-600/100 rounded-[28px]" >
                 <h3
                     className="
                     text-2xl
@@ -75,14 +75,14 @@ export default function TechCard({
                 </h3>
                 </div>
 
-                <div className=" bg-cyan-600/50 rounded-[28px]" >
+                <div className=" bg-cyan-100/100 rounded-[28px] text-center text-sm" >
                 <p
                     className="
                     mt-3
                     text-lg
                     leading-7
                     font-bold
-                    text-cyan-100
+                    text-cyan-900
                     size-lg
                     flex
                     pr-20
