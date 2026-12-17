@@ -1,4 +1,6 @@
 @import "tailwindcss";
+@import "./CSS/Palette.css";
+@import "./CSS/Scrollbar.css";
 @theme {
   --color-midnight: #121063;
   --color-tahiti: #3ab7bf;

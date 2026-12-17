@@ -1,0 +1,37 @@
+:root {
+  --palette-mist: #E5E5F0;
+  --palette-powder-blue: #C6D8FB;
+  --palette-violet: #683BE4;
+  --palette-electric-violet: #7540FA;
+  --palette-slate: #495880;
+  --palette-sky: #428DFF;
+  --palette-blue: #0101FF;
+  --palette-aqua: #9ED3E4;
+  --palette-coral: #FF8247;
+  --palette-lemon: #F1EC5C;
+  --palette-lavender: #817BEC;
+  --palette-cyan: #8FE8FF;
+  --palette-royal-blue: #3259FB;
+  --palette-pink: #ECA3B7;
+  --palette-gold: #F1CA5C;
+  --palette-navy: #1B356B;
+}
+
+@theme inline {
+  --color-palette-mist: var(--palette-mist);
+  --color-palette-powder-blue: var(--palette-powder-blue);
+  --color-palette-violet: var(--palette-violet);
+  --color-palette-electric-violet: var(--palette-electric-violet);
+  --color-palette-slate: var(--palette-slate);
+  --color-palette-sky: var(--palette-sky);
+  --color-palette-blue: var(--palette-blue);
+  --color-palette-aqua: var(--palette-aqua);
+  --color-palette-coral: var(--palette-coral);
+  --color-palette-lemon: var(--palette-lemon);
+  --color-palette-lavender: var(--palette-lavender);
+  --color-palette-cyan: var(--palette-cyan);
+  --color-palette-royal-blue: var(--palette-royal-blue);
+  --color-palette-pink: var(--palette-pink);
+  --color-palette-gold: var(--palette-gold);
+  --color-palette-navy: var(--palette-navy);
+}

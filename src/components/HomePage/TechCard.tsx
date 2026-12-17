@@ -28,7 +28,6 @@ export default function TechCard({
             duration-300
             hover:scale-[1.02]
             hover:bg-white/25
-    [clip-path:polygon(0_0,100%_0,90%_100%,0_100%)]
             "
             style={{
         backgroundImage: `url(${Water})`,
